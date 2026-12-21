@@ -2,7 +2,7 @@
 
 ## Olá! Sou Victor Gabriel 👋
 
-**Revenue Operations • Sales Operations • GTM Ops • Dados e IA aplicada**
+**Revenue Operations · Sales Ops | R$ 6,7 mi em cross-sell | Dynamics, HubSpot, Power BI e automação | Pós RevOps ESPM**
 
 Transformo dados de clientes e de vendas em processos, indicadores e automações que fazem a receita crescer.
 
